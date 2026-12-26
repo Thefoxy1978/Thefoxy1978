@@ -237,7 +237,7 @@ export const portfolioItems: PortfolioItem[] = [
      {
     title: 'Control Resonant Remedy',
         description: 'Quality Assurance, testing the game and reporting bugs.',
-        url: 'https://store.steampowered.com/app/2272540/FBC_Firebreak/',
+        url: 'https://store.steampowered.com/app/3669870/CONTROL_Resonant/',
     image: porfolioImage4,
   },
     {
