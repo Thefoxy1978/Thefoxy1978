@@ -90,7 +90,7 @@ export const heroData: Hero = {
  * About section
  */
 export const aboutData: About = {
-  description: `Passionate about creating and optimizing gameplay experiences and debugging. Currently exploring opportunities in indie, AA, and AAA studios as a Junior Game Programmer, aiming to contribute to gameplay systems and technical development. Always excited to talk about how to optimize games, new mechanics, or find bugs over lunch or coffee breaks.`,
+  description: `Junior Gameplay Programmer / QA Tester with a C++ and Unreal Engine 5 foundation from AIV Academy and hands-on QA experience on a shipped AAA title (FBC: Firebreak,Control Resonant, Remedy Entertainment). Builds gameplay systems, player controllers, NPC AI and tools, and contributes to open-source game decompilation projects.`,
   aboutItems: [
     //{label: 'jj', text: '23', Icon: CalendarIcon},
     {label: 'Location', text: 'Benevento', Icon: MapIcon},
@@ -153,6 +153,10 @@ export const skills: SkillGroup[] = [
             name: 'Godot',
             level: 10,
         },
+        {
+            name: 'Custom C++ Engine',
+            level: 10,
+        },
     ],
     },
     {
@@ -163,11 +167,11 @@ export const skills: SkillGroup[] = [
                 level: 10,
             },
             {
-                name: 'Visual Studio',
+                name: 'Perforce',
                 level: 10,
             },
             {
-                name: 'Perforce',
+                name: 'Visual Studio',
                 level: 10,
             },
             {
@@ -183,7 +187,15 @@ export const skills: SkillGroup[] = [
                 level: 10,
             },
             {
-                name: 'Ghidra',
+                name: 'Jira',
+                level: 10,
+            },
+            {
+                name: 'TestRail',
+                level: 10,
+            },
+            {
+                name: 'RenderDoc',
                 level: 10,
             },
         ],
@@ -222,6 +234,12 @@ export const portfolioItems: PortfolioItem[] = [
         url: 'https://store.steampowered.com/app/2272540/FBC_Firebreak/',
     image: porfolioImage10,
   },
+     {
+    title: 'Control Resonant Remedy',
+        description: 'Quality Assurance, testing the game and reporting bugs.',
+        url: 'https://store.steampowered.com/app/2272540/FBC_Firebreak/',
+    image: porfolioImage4,
+  },
     {
     title: 'Silent Hill 3 - Decompilation',
     description: 'Contributor to the Silent Hill 3 Decompilation project.',
@@ -233,12 +251,6 @@ export const portfolioItems: PortfolioItem[] = [
       description: 'C++ and DirectX 11 recreation of the PS3 interface for PC.',
       url: 'https://thefoxy1978.github.io/XMB/',
     image: porfolioImage12,
-    },
-    {
-      title: 'MediEvil Decompilation',
-      description: 'Contributor to the MediEvil Decompilation project.',
-      url: 'https://github.com/MediEvilDecompilation/medievil-decomp',
-    image: porfolioImage4,
     },
     {
       title: 'Corpse Party Localization',
@@ -312,9 +324,23 @@ export const education: TimelineItem[] = [
 
 export const experience: TimelineItem[] = [
     {
-    date: 'March 2025 - April 2025',
+    date: '2025',
     location: 'Remedy Entertainment',
-    title: 'PlayTest - FBC: Firebreak',
+    title: 'Quality Assurance Tester - FBC: Firebreak',
+    content: (
+        <p>
+            Executed gameplay testing across multiple builds,
+            Performer functional and regression testing on game features,
+            Identified and reported bugs during gameplay sessions,
+            Re-tested fixes to ensure Issues were resolved correctly.
+        </p>
+        
+    ),
+},
+   {
+    date: '2026',
+    location: 'Remedy Entertainment',
+    title: 'Quality Assurance Tester - Control Resonant',
     content: (
         <p>
             Executed gameplay testing across multiple builds,
